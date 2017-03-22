@@ -1,9 +1,10 @@
 Table of Contents:
 
-1. Overview
-2. Design
-3. Development
-4. Production
+1. [Overview](#overview)
+2. [Design](#design)
+3. [Development](#development)
+4. [Production](#production)
+5. [Documentation](#documentation)
 
 ## Overview
 
