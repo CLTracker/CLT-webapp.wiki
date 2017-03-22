@@ -26,6 +26,44 @@ Webpack does all of these things. For all typescript files which make up the fro
 
 ## Design
 
+CLT has a number of key design philosophies that one should consider when contributing:
+
+* UI construction should adhere to the [Material Design](https://material.io/guidelines/) guidelines. 
+* Avoid vibrant colors, stick to colors defined in the palette
+* Use cookies for local user storage, treat user data as _de-synchronized_ (that is, data must be synchronized before patching)
+
 ## Development
 
+In order to run the development server for the CLT frontend, first make sure you have the repository cloned and all npm packages installed:
+
+```
+git clone https://username@github.com/CLT/CLT-webapp
+
+cd CLT-webapp
+cd frontend
+
+npm install
+```
+
+Once installed, there are two possible options for starting up a development server. 
+* `npm start` will run a standard webpack dev server, any changes made will refresh the page
+* `npm run start:hmr` will run a webpack dev server with _hot module replacement_. Instead of a page refreshing when changes are made, the hmr module will only replace the sections changed and avoid refreshing the page. **warning:** HMR mode will often times break animations which are bound to 'on load' type events.
+
+Once you've run either of these commands, wait for the webpack server to start then visit [http://localhost:8080](http://localhost:8080) in your browser.
+
+**note:** If you encounter any errors in the web console or during the build process, please post an issue and include your error. This is often caused by NPM dependencies which update and conflict with each other.
+
 ## Production
+
+To prepare the frontend for production, all that's needed is to run the following:
+
+```
+cd CLT-webapp
+cd frontend
+
+npm run build
+```
+
+### Documentation
+
+In code documentation can be generate via running `npm run docs`
