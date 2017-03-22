@@ -24,5 +24,5 @@ Private API
 * Body(PATCH only): `{ Auth0Token, user_metadata: /* fields */ }`
 * Function: 
   * **PATCH**: Modifies user database fields specified in body of request inside user_metadata object
-  * **GET**: Returns user data
-* Returns: `{ user_metadata: [data] } | { Auth0Token, user_metadata: [data] }`
+  * **GET**: Returns user data in Auth0Token format with user_metadata appended onto token
+* Returns: `{ Auth0Token, user_metadata: [data] }`
