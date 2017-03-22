@@ -5,7 +5,8 @@ Table of Contents
 * Public
   1. 
 * Private
-  1. [/login](#/login)
+  1. [/login](#login-login)
+  2. [/user/:id](#user-userid)
 
 Public API
 ------------------------
