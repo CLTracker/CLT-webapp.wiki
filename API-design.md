@@ -3,7 +3,7 @@ This document contains all proposed API features offered by the backend, and exp
 Table of Contents
 
 * Public
-  1. [/news](#news)
+  1. [/news](#news-news)
 * Private
   1. [/login](#login-login)
   2. [/user/:id](#user-userid)
