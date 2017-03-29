@@ -3,13 +3,18 @@ This document contains all proposed API features offered by the backend, and exp
 Table of Contents
 
 * Public
-  1. 
+  1. [/get](#news)
 * Private
   1. [/login](#login-login)
   2. [/user/:id](#user-userid)
 
 Public API
 ------------------------
+### News (/news)
+* Proposed HTTP methods: **GET**
+* Body: None
+* Function: Returns a JSON object containing a list of news objects to display on the home page
+* Returns: `{ news: [ /* any number of:  */ { title: string, logo: string, text: string } ] }`
 
 Private API
 ------------------------
