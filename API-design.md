@@ -8,13 +8,13 @@ Table of Contents
   * [/schedule/:conf](#schedule-scheduleconf) ** TODO**
   * [/exhibitors/:conf](#exhibitors-exhibitorconf) **TODO**
 * Private
-  1. [/login](#login-login)
-  2. [/user/:id](#user-userid)
-  3. [/img](#image-img)
-  4. [/edit/conference](#edit-conference-editconference)
-  5. [/edit/news](#edit-news-editnews)
-  6. [/edit/exhibitors](#edit-exhibitor-list-editexhibitors)
-  7. [/edit/schedules](#edit-schedule-editschedule) **TODO*
+  * [/login](#login-login)
+  * [/user/:id](#user-userid)
+  * [/img](#image-img)
+  * [/edit/conference](#edit-conference-editconference)
+  * [/edit/news](#edit-news-editnews)
+  * [/edit/exhibitors](#edit-exhibitor-list-editexhibitors)
+  * [/edit/schedules](#edit-schedule-editschedule) **TODO*
 
 Public API
 ------------------------
