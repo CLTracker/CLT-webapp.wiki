@@ -11,10 +11,10 @@ Table of Contents
   * [/login](#login-login)
   * [/user/:id](#user-userid)
   * [/img](#image-img)
-  * [/edit/conference](#edit-conference-editconference)
-  * [/edit/news](#edit-news-editnews)
-  * [/edit/exhibitors](#edit-exhibitor-list-editexhibitors)
-  * [/edit/schedules](#edit-schedule-editschedule) **TODO**
+  * [/edit/conference/:conf](#edit-conference-editconferenceconf)
+  * [/edit/news/:conf](#edit-news-editnewsconf)
+  * [/edit/exhibitors/:conf](#edit-exhibitor-list-editexhibitorsconf)
+  * [/edit/schedules/:conf](#edit-schedule-editscheduleconf) **TODO**
 
 Public API
 ------------------------
@@ -61,23 +61,23 @@ Private API
 * Function: Uses the Imgur API to upload the posted image and return a link which is then used by the frontend / stored by the database. _Note_ no database modification will be made in this route, it will only upload images to the Imgur API and return a link to the frontend
 * Returns: `{ link: string }`
 
-### Edit Conference (/edit/conference)
+### Edit Conference (/edit/conference/:conf)
 * Proposed HTTP Methods: **PATCH**
 * Body: `{ source: unique_id, fields: { /* fields to replace */ } }`
 * Function: Checks permissions of user _source_, and if allowed to update (is conference organizer) replace all columns appearing _fields_ with new data supplied by post object
 * Returns: `{ status: int }`
 
-### Edit News (/edit/news)
+### Edit News (/edit/news/:conf)
 * Proposed HTTP Methods: **POST**
 * Body: `{ source: unique_id, news_item: { title: string, text: string, logo: string } }`
 * Function: Checks permissions of user _source_, and if allowed to update (is conference organizer) add news_item as a new row in the _news_ table
 * Returns: `{ status: int }`
 
-### Edit Exhibitor List (/edit/exhibitors)
+### Edit Exhibitor List (/edit/exhibitors/:conf)
 * Proposed HTTP Methods: **POST**
 * Body: `{ source: unique_id, email: string }`
 * Function: Checks permission of user _source_, if allowed (is conference organizer) then adds email to permitted exhibitors
 * Returns: `{ status: int }`
 
-### Edit Schedule (/edit/schedule)
+### Edit Schedule (/edit/schedule/:conf)
 * TBD
