@@ -7,6 +7,7 @@ Table of Contents
 * Private
   1. [/login](#login-login)
   2. [/user/:id](#user-userid)
+  3. [/img](#image-img)
 
 Public API
 ------------------------
@@ -31,3 +32,9 @@ Private API
   * **PATCH**: Modifies user database fields specified in body of request inside user_metadata object
   * **GET**: Returns user data in Auth0Token format with user_metadata appended onto token
 * Returns: `{ Auth0Token, user_metadata: [data] }`
+
+### Image (/img)
+* Proposed Http Methods: ** POST**
+* Body: `{ image: Object }`
+* Function: Uses the Imgur API to upload the posted image and return a link which is then used by the frontend / stored by the database. _Note_ no database modification will be made in this route, it will only upload images to the Imgur API and return a link to the frontend
+* Returns: `{ link: string }`
