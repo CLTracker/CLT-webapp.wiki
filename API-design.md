@@ -5,7 +5,7 @@ Table of Contents
 * Public
   * [/news/:conf](#news-newsconf)
   * [/info/:conf](#info-infoconf)
-  * [/schedule/:conf](#schedule-scheduleconf) ** TODO**
+  * [/schedule/:conf](#schedule-scheduleconf) **TODO**
   * [/exhibitors/:conf](#exhibitors-exhibitorconf) **TODO**
 * Private
   * [/login](#login-login)
@@ -14,7 +14,7 @@ Table of Contents
   * [/edit/conference](#edit-conference-editconference)
   * [/edit/news](#edit-news-editnews)
   * [/edit/exhibitors](#edit-exhibitor-list-editexhibitors)
-  * [/edit/schedules](#edit-schedule-editschedule) **TODO*
+  * [/edit/schedules](#edit-schedule-editschedule) **TODO**
 
 Public API
 ------------------------
