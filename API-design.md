@@ -3,10 +3,10 @@ This document contains all proposed API features offered by the backend, and exp
 Table of Contents
 
 * Public
-  1. [/news/:conf](#news-newsconf)
-  2. [/info/:conf](#info-infoconf)
-  3. [/schedule/:conf](#schedule-scheduleconf) ** TODO**
-  4. [/exhibitors/:conf](#exhibitors-exhibitorconf) **TODO**
+  * [/news/:conf](#news-newsconf)
+  * [/info/:conf](#info-infoconf)
+  * [/schedule/:conf](#schedule-scheduleconf) ** TODO**
+  * [/exhibitors/:conf](#exhibitors-exhibitorconf) **TODO**
 * Private
   1. [/login](#login-login)
   2. [/user/:id](#user-userid)
