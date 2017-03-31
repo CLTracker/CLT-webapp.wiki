@@ -3,10 +3,10 @@ This document contains all proposed API features offered by the backend, and exp
 Table of Contents
 
 * Public
-  1. [/news/:conf](#news-news)
-  2. [/info/:conf]()
-  3. [/schedule/:conf]()
-  4. [/exhibitors/:conf]()
+  1. [/news/:conf](#news-newsconf)
+  2. [/info/:conf](#info-infoconf)
+  3. [/schedule/:conf](#schedule-scheduleconf) ** TODO**
+  4. [/exhibitors/:conf](#exhibitors-exhibitorconf) **TODO**
 * Private
   1. [/login](#login-login)
   2. [/user/:id](#user-userid)
@@ -14,15 +14,30 @@ Table of Contents
   4. [/edit/conference](#edit-conference-editconference)
   5. [/edit/news](#edit-news-editnews)
   6. [/edit/exhibitors](#edit-exhibitor-list-editexhibitors)
-  7. [/edit/schedules](#edit-schedule-editschedule)
+  7. [/edit/schedules](#edit-schedule-editschedule) **TODO*
 
 Public API
 ------------------------
-### News (/news)
+### News (/news/:conf)
 * Proposed HTTP methods: **GET**
 * Body: None
 * Function: Returns a JSON object containing a list of news objects to display on the home page
 * Returns: `{ news: [ /* any # of:  */ { title: string, logo: string, text: string } ] }`
+
+### Info (/info/:conf)
+* Proposed HTTP methods: **GET**
+* Body: None
+* Function: Returns a JSON object containing info from conference table (name/location/time)
+* Returns: `{ ConfName: string, StartDate: date, EndDate: date, Location: varchar }`
+
+### Schedule (/schedule/:conf)
+* TBD
+
+### Exhibitors (/exhibitors/:conf)
+* Proposed HTTP methods: **GET**
+* Body: None
+* Function: Returns a JSON object containing list of exhibitors
+* Returns: `{ exhibitors: [ /* TBD */ ] }`
 
 Private API
 ------------------------
