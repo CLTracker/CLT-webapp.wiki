@@ -8,10 +8,10 @@ Table of Contents
   1. [/login](#login-login)
   2. [/user/:id](#user-userid)
   3. [/img](#image-img)
-  4. [/edit/conference]()
-  5. [/edit/news]()
-  6. [/edit/exhibitors]()
-  7. [/edit/schedules]()
+  4. [/edit/conference](#edit-conference-editconference)
+  5. [/edit/news](#edit-news-editnews)
+  6. [/edit/exhibitors](#edit-exhibitors-editexhibitors)
+  7. [/edit/schedules](#edit-schedule-editschedule)
 
 Public API
 ------------------------
