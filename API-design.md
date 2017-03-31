@@ -8,6 +8,10 @@ Table of Contents
   1. [/login](#login-login)
   2. [/user/:id](#user-userid)
   3. [/img](#image-img)
+  4. [/edit/conference]()
+  5. [/edit/news]()
+  6. [/edit/exhibitors]()
+  7. [/edit/schedules]()
 
 Public API
 ------------------------
@@ -34,7 +38,28 @@ Private API
 * Returns: `{ Auth0Token, user_metadata: [data] }`
 
 ### Image (/img)
-* Proposed Http Methods: ** POST**
+* Proposed HTTP Methods: **POST**
 * Body: `{ image: Object }`
 * Function: Uses the Imgur API to upload the posted image and return a link which is then used by the frontend / stored by the database. _Note_ no database modification will be made in this route, it will only upload images to the Imgur API and return a link to the frontend
 * Returns: `{ link: string }`
+
+### Edit Conference (/edit/conference)
+* Proposed HTTP Methods: **PATCH**
+* Body: `{ source: unique_id, fields: { /* fields to replace */ } }`
+* Function: Checks permissions of user _source_, and if allowed to update (is conference organizer) replace all columns appearing _fields_ with new data supplied by post object
+* Returns: `{ status: int }`
+
+### Edit News (/edit/news)
+* Proposed HTTP Methods: **POST**
+* Body: `{ source: unique_id, news_item: { title: string, text: string, logo: string } }`
+* Function: Checks permissions of user _source_, and if allowed to update (is conference organizer) add news_item as a new row in the _news_ table
+* Returns: `{ status: int }`
+
+### Edit Exhibitor List (/edit/exhibitors)
+* Proposed HTTP Methods: **POST**
+* Body: `{ source: unique_id, email: string }`
+* Function: Checks permission of user _source_, if allowed (is conference organizer) then adds email to permitted exhibitors
+* Returns: `{ status: int }`
+
+### Edit Schedule (/edit/schedule)
+* TBD
