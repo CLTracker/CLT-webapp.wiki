@@ -10,7 +10,7 @@ Table of Contents
   3. [/img](#image-img)
   4. [/edit/conference](#edit-conference-editconference)
   5. [/edit/news](#edit-news-editnews)
-  6. [/edit/exhibitors](#edit-exhibitors-editexhibitors)
+  6. [/edit/exhibitors](#edit-exhibitor-list-editexhibitors)
   7. [/edit/schedules](#edit-schedule-editschedule)
 
 Public API
