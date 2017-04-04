@@ -47,12 +47,12 @@ Private API
 * Function: Checks if user has login privileges from appropriate table, creates user database entry if new, otherwise pulls metadata from database entry and returns token with metadata
 * Returns: `{ user_data } | ErrorCode`
 
-### User (/user/:id)
+### User (/user/:conf/:id)
 * Proposed HTTP Methods: **GET**, **PATCH**
-* Body(PATCH only): `{ Auth0Token, user_metadata: /* fields */ }`
+* Body(PATCH only): `{ in_user_data }`
 * Function: 
-  * **PATCH**: Modifies user database fields specified in body of request inside user_metadata object
-  * **GET**: Returns user data in Auth0Token format with user_metadata appended onto token
+  * **PATCH**: Modifies user database fields specified inside `in_user_data`
+  * **GET**: Returns user data in json_format
 * Returns: `{ user_data }`
 
 ### Image (/img)
