@@ -45,7 +45,7 @@ Private API
 * Proposed HTTP Methods: **POST**
 * Body: `{ Auth0Token, loginType: string }` ([Auth0Token Example](https://github.com/CLTracker/CLT-webapp/issues/15))
 * Function: Checks if user has login privileges from appropriate table, creates user database entry if new, otherwise pulls metadata from database entry and returns token with metadata
-* Returns: `{ Auth0Token, user_metadata: [data] } | { Auth0Token } | ErrorCode`
+* Returns: `{ user_data } | ErrorCode`
 
 ### User (/user/:id)
 * Proposed HTTP Methods: **GET**, **PATCH**
@@ -53,7 +53,7 @@ Private API
 * Function: 
   * **PATCH**: Modifies user database fields specified in body of request inside user_metadata object
   * **GET**: Returns user data in Auth0Token format with user_metadata appended onto token
-* Returns: `{ Auth0Token, user_metadata: [data] }`
+* Returns: `{ user_data }`
 
 ### Image (/img)
 * Proposed HTTP Methods: **POST**
