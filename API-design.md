@@ -47,7 +47,7 @@ Private API
 * Function: Checks if user has login privileges from appropriate table, creates user database entry if new, otherwise pulls metadata from database entry and returns token with metadata
 * Returns: `{ user_data } | ErrorCode`
 
-### User (/user/:conf/:id)
+### User (/user/:id)
 * Proposed HTTP Methods: **GET**, **PATCH**
 * Body(PATCH only): `{ in_user_data }`
 * Function: 
