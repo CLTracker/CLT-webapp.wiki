@@ -38,7 +38,7 @@ CLT has a number of key design philosophies that one should consider when contri
 In order to run the development server for the CLT frontend, first make sure you have the repository cloned and all npm packages installed:
 
 ```
-git clone https://username@github.com/CLT/CLT-webapp
+git clone https://username@github.com/CLTracker/CLT-webapp
 
 cd CLT-webapp
 cd frontend
