@@ -22,7 +22,7 @@ Public API
 * Proposed HTTP methods: **GET**
 * Body: None
 * Function: Returns a JSON object containing a list of news objects to display on the home page
-* Returns: `{ news: [ /* any # of:  */ { title: string, logo: string, text: string } ] }`
+* Returns: `[ /* any # of:  */ { title: string, logo: string, text: string } ]`
 
 ### Info (/info/:conf)
 * Proposed HTTP methods: **GET**
