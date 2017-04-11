@@ -5,8 +5,8 @@ Table of Contents
 * Public
   * [/news/:conf](#news-newsconf)
   * [/info/:conf](#info-infoconf)
-  * [/schedule/:conf](#schedule-scheduleconf) **TODO**
-  * [/exhibitors/:conf](#exhibitors-exhibitorconf) **TODO**
+  * [/schedule/:conf](#schedule-scheduleconf)
+  * [/exhibitors/:conf](#exhibitors-exhibitorconf)
 * Private
   * [/login](#login-login)
   * [/user/:id](#user-userid)
