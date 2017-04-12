@@ -1,4 +1,4 @@
-#Running the server locally
+# Running the server locally
 In order to run backend locally, all you need to do is run
     ./clt_backend.py 
 from the directory which you have the file saved in.
