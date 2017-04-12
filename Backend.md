@@ -1,4 +1,9 @@
-## Running the server locally
+## Installing requirements
+All requirements are contained in the requirements.txt file in the CLT-webapp/backend directory.  
+To install, run  
+    sudo pip3 install -r requirements.txt  
+
+## Running the backend locally
 In order to run backend locally, all you need to do is run  
   
     ./clt_backend.py   
