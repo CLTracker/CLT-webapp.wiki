@@ -5,6 +5,7 @@ To install, run
     sudo pip3 install -r requirements.txt  
 
 ## Running the backend locally
+To be able to run the backend, you will need to have any version of python3 installed. The server will be running version 3.4.2.   
 In order to run backend locally, all you need to do is run  
   
     ./clt_backend.py   
