@@ -1,6 +1,7 @@
 ## Installing requirements
 All requirements are contained in the requirements.txt file in the CLT-webapp/backend directory.  
 To install, run  
+
     sudo pip3 install -r requirements.txt  
 
 ## Running the backend locally
