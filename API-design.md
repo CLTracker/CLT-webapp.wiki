@@ -10,7 +10,7 @@ Table of Contents
 * Private
   * [/login](#login-login)
   * [/user/:id](#user-userid)
-  * [/user/exhibitors/:conf]()
+  * [/user/exhibitors/:conf](#user-userexhibitorsconf)
   * [/img](#image-img)
   * [/edit/conference/:conf](#edit-conference-editconferenceconf)
   * [/edit/news/:conf](#edit-news-editnewsconf)
