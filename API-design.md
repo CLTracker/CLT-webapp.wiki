@@ -76,7 +76,7 @@ Private API
 
 ### Edit News (/edit/news/:conf)
 * Proposed HTTP Methods: **POST**
-* Body: `{ source: unique_id, news_item: { title: string, text: string, logo: string } }`
+* Body: `{ source: unique_id, news_item: { title: string, text: string, logo: string, author: string } }`
 * Function: Checks permissions of user _source_, and if allowed to update (is conference organizer) add news_item as a new row in the _news_ table
 * Returns: `{ status: int }`
 
