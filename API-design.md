@@ -10,6 +10,7 @@ Table of Contents
 * Private
   * [/login](#login-login)
   * [/user/:id](#user-userid)
+  * [/user/exhibitors/:conf]()
   * [/img](#image-img)
   * [/edit/conference/:conf](#edit-conference-editconferenceconf)
   * [/edit/news/:conf](#edit-news-editnewsconf)
@@ -54,6 +55,11 @@ Private API
   * **PATCH**: Modifies user database fields specified inside `in_user_data`
   * **GET**: Returns user data in json_format
 * Returns: `{ user_data }`
+
+### User (/user/exhibitors/:conf)
+* Proposed HTTP Methods: **GET**
+* Function: 
+  * **GET**: Returns list of all exhibitor **users** for a conference
 
 ### Image (/img)
 * Proposed HTTP Methods: **POST**
