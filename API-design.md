@@ -82,8 +82,8 @@ Private API
 
 ### Edit Exhibitor List (/edit/exhibitors/:conf)
 * Proposed HTTP Methods: **POST**
-* Body: `{ source: unique_id, email: string }`
-* Function: Checks permission of user _source_, if allowed (is conference organizer) then adds email to permitted exhibitors
+* Body: `{ source: string, email: string, conference_id: string }`
+* Function: Checks if source is allowed, then adds email and conference_id to permitted exhibitors table
 * Returns: `{ status: int }`
 
 ### Edit Schedule (/edit/schedule/:conf)
