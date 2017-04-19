@@ -60,6 +60,7 @@ Private API
 * Proposed HTTP Methods: **GET**
 * Function: 
   * **GET**: Returns list of all exhibitor **users** for a conference
+* Returns: `{ email: string, name: string, company: string }`
 
 ### Image (/img)
 * Proposed HTTP Methods: **POST**
