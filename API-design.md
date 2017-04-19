@@ -82,7 +82,7 @@ Private API
 
 ### Edit Exhibitor List (/edit/exhibitors/:conf)
 * Proposed HTTP Methods: **POST**
-* Body: `{ source: string, email: string, conference_id: string }`
+* Body: `{ source: string, email: string }`
 * Function: Checks if source is allowed, then adds email and conference_id to permitted exhibitors table
 * Returns: `{ status: int }`
 
