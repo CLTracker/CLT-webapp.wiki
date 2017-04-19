@@ -43,7 +43,7 @@ Private API
 ------------------------
 ### Login (/login)
 * Proposed HTTP Methods: **POST**
-* Body: `{ Auth0Token, loginType: string }` ([Auth0Token Example](https://github.com/CLTracker/CLT-webapp/issues/15))
+* Body: `{ Auth0Token, loginType: string, conference: string }` ([Auth0Token Example](https://github.com/CLTracker/CLT-webapp/issues/15))
 * Function: Checks if user has login privileges from appropriate table, creates user database entry if new, otherwise pulls metadata from database entry and returns token with metadata
 * Returns: `{ user_data } | ErrorCode`
 
