@@ -31,7 +31,7 @@ Public API
 * Body: None
 * Function: Returns a JSON object containing info from conference table (name/location/time)
 * Returns: `{ ConfName: string, StartDate: date, EndDate: date, Location: varchar }`
-* * [ ] Implemented
+* [ ] Implemented
 
 ### Schedule (/schedule/:conf)
 * TBD
