@@ -97,7 +97,7 @@ Private API
 * Proposed HTTP Methods: **POST**
 * Body: `{ source: string, email: string }`
 * Function: Checks if source is allowed, then adds email and conference_id to permitted exhibitors table
-* Returns: `{ status: int }`
+* Returns: `[ /*any # of:*/ { title: string, logo: string, text: string, author: string } ]`
 * * [x] Implemented
 
 ### Edit Schedule (/edit/schedule/:conf)
