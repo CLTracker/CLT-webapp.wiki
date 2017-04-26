@@ -34,7 +34,11 @@ Public API
 * [x] Implemented
 
 ### Schedule (/schedule/:conf)
-* TBD
+* Proposed HTTP methods: **GET**
+* Body: None
+* Function: Returns a JSON object containing list of schedule event objects
+* Returns: `{ "start": string, "end": string, "name": string, "color": Object, "resizable": Object, "draggable": boolean }`
+* * [ ] Implemented
 
 ### Exhibitors (/exhibitors/:conf)
 * Proposed HTTP methods: **GET**
@@ -97,4 +101,8 @@ Private API
 * * [x] Implemented
 
 ### Edit Schedule (/edit/schedule/:conf)
-* TBD
+* Proposed HTTP methods: **PATCH**
+* Body: `[ */any # of*/ { "start": string, "end": string, "name": string, "color": Object, "resizable": Object, "draggable": boolean }]`
+* Function: Returns a JSON object containing list of schedule event objects
+* Returns: `[ */any # of*/ { "start": string, "end": string, "name": string, "color": Object, "resizable": Object, "draggable": boolean }]`, or error
+* * [ ] Implemented
