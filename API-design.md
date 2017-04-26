@@ -37,7 +37,7 @@ Public API
 * Proposed HTTP methods: **GET**
 * Body: None
 * Function: Returns a JSON object containing list of schedule event objects
-* Returns: `{ "start": string, "end": string, "name": string, "color": Object, "resizable": Object, "draggable": boolean }`
+* Returns: `[ /*any # of*/ { "start": string, "end": string, "name": string, "color": Object, "resizable": Object, "draggable": boolean }]`
 * * [ ] Implemented
 
 ### Exhibitors (/exhibitors/:conf)
