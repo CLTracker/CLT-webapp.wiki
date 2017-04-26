@@ -77,7 +77,7 @@ Private API
 * Body: `{ image: Object }`
 * Function: Uses the Imgur API to upload the posted image and return a link which is then used by the frontend / stored by the database. _Note_ no database modification will be made in this route, it will only upload images to the Imgur API and return a link to the frontend
 * Returns: `{ link: string }`
-* * [ ] Implemented
+* * [x] Implemented
 
 ### Edit Conference (/edit/conference/:conf)
 * Proposed HTTP Methods: **PATCH**
