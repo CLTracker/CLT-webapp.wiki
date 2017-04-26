@@ -24,14 +24,14 @@ Public API
 * Body: None
 * Function: Returns a JSON object containing a list of news objects to display on the home page
 * Returns: `[ /*any # of:*/ { title: string, logo: string, text: string, author: string } ]`
-* * [ ] Implemented
+* * [x] Implemented
 
 ### Info (/info/:conf)
 * Proposed HTTP methods: **GET**
 * Body: None
 * Function: Returns a JSON object containing info from conference table (name/location/time)
 * Returns: `{ ConfName: string, StartDate: date, EndDate: date, Location: varchar }`
-* [ ] Implemented
+* [x] Implemented
 
 ### Schedule (/schedule/:conf)
 * TBD
@@ -41,7 +41,7 @@ Public API
 * Body: None
 * Function: Returns a JSON object containing list of exhibitors
 * Returns: `{ exhibitors: [ /* TBD */ ] }`
-* * [ ] Implemented
+* * [x] Implemented
 
 Private API
 ------------------------
@@ -50,7 +50,7 @@ Private API
 * Body: `{ Auth0Token, loginType: string, conference: string }` ([Auth0Token Example](https://github.com/CLTracker/CLT-webapp/issues/15))
 * Function: Checks if user has login privileges from appropriate table, creates user database entry if new, otherwise pulls metadata from database entry and returns token with metadata
 * Returns: `{ user_data } | ErrorCode`
-* * [ ] Implemented
+* * [x] Implemented
 
 ### User (/user/:id)
 * Proposed HTTP Methods: **GET**, **PATCH**
@@ -59,14 +59,14 @@ Private API
   * **PATCH**: Modifies user database fields specified inside `in_user_data`
   * **GET**: Returns user data in json_format
 * Returns: `{ user_data }`
-* * [ ] Implemented
+* * [x] Implemented
 
 ### User (/user/exhibitors/:conf)
 * Proposed HTTP Methods: **GET**
 * Function: 
   * **GET**: Returns list of all exhibitor **users** for a conference
 * Returns: `[ /* any # of:  */ { email: string, name: string, company: string }]`
-* * [ ] Implemented
+* * [x] Implemented
 
 ### Image (/img)
 * Proposed HTTP Methods: **POST**
@@ -80,21 +80,21 @@ Private API
 * Body: `{ source: unique_id, fields: { /* fields to replace */ } }`
 * Function: Checks permissions of user _source_, and if allowed to update (is conference organizer) replace all columns appearing _fields_ with new data supplied by post object
 * Returns: `{ status: int }`
-* * [ ] Implemented
+* * [x] Implemented
 
 ### Edit News (/edit/news/:conf)
 * Proposed HTTP Methods: **POST**
 * Body: `{ source: unique_id, news_item: { title: string, text: string, logo: string, author: string } }`
 * Function: Checks permissions of user _source_, and if allowed to update (is conference organizer) add news_item as a new row in the _news_ table
 * Returns: `{ status: int }`
-* * [ ] Implemented
+* * [x] Implemented
 
 ### Edit Exhibitor List (/edit/exhibitors/:conf)
 * Proposed HTTP Methods: **POST**
 * Body: `{ source: string, email: string }`
 * Function: Checks if source is allowed, then adds email and conference_id to permitted exhibitors table
 * Returns: `{ status: int }`
-* * [ ] Implemented
+* * [x] Implemented
 
 ### Edit Schedule (/edit/schedule/:conf)
 * TBD
